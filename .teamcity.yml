@@ -3,10 +3,13 @@ jobs:
   Build:
     steps:
       - type: script
-        script-content: echo build
+        script-content: echo build9
   Notify:
+    repositories:
+      - main: 
+          enabled: false
     steps:
       - type: script
-        script-content: echo notify
+        script-content: echo notify9
 secrets:
   secret.token: credentialsJSON:4fda3f96-2b04-43a1-80ba-8616ee7d58e6
